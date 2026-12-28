@@ -46,7 +46,7 @@ GEM
       rspec-support (~> 3.13.0)
     rspec-support (3.13.8)
     rubyzip (3.7.0)
-    simplecov (1.3.2)
+    simplecov (1.3.3)
     vcr (6.4.1)
     webmock (3.34.0)
       addressable (>= 2.8.0)
